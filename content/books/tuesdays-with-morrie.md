@@ -1,6 +1,7 @@
 ---
 publish: true
 title: Tuesdays with Morrie
+created: "2026-12-02"
 ---
 
 **Author:** Mitch Albom  
