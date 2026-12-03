@@ -4,7 +4,3 @@
 
 
 Here's my reading journey - books that have shaped my thinking, ones I'm currently exploring, and those waiting on my shelf.
-
-## Reading library
-
-- [[books/tuesdays-with-morrie|Tuesdays with Morrie]] — Mitch Albom (1997)
